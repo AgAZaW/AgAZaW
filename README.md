@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi! ❀
 
-<!--
-**AgAZaW/AgAZaW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# AgAZaW
 
-Here are some ideas to get you started:
+`URBANISM / TECHNOLOGY / DESIGN`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Stockholm, Sweden.
+
+I study Urban Planning at Stockholm University and explore
+the intersection of cities, technology and human experience.
+
+My interests extend beyond conventional urban planning
+into programming, artificial intelligence, robotics,
+aviation, architecture and future mobility.
+
+---
+
+### Areas of interest
+
+- Urban intelligence and spatial analysis
+- Emerging technologies and artificial intelligence
+- Aviation and autonomous mobility
+- Architecture and computational design
+- International urban development
+
+### Currently exploring
+
+- Python and computational problem-solving
+- Git and GitHub
+- Geographic Information Systems (GIS)
+- Web development and digital prototyping
+
+---
+
+*Curiosity, precision and continuous learning.*
+
+Stockholm, Sweden
