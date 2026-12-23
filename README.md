@@ -1,36 +1,113 @@
-# AgAZaW
-## Hi! ❀
-
-
-
-`URBANISM / TECHNOLOGY / DESIGN`
-
-<h3 align="center">
-· 22, 𝘴𝘵𝘶𝘥𝘺𝘪𝘯𝘨 𝘶𝘳𝘣𝘢𝘯 𝘱𝘭𝘢𝘯𝘯𝘪𝘯𝘨 𝘪𝘯 𝘚𝘵𝘰𝘤𝘬𝘩𝘰𝘭𝘮. 𝘐𝘯𝘵𝘰 𝘤𝘪𝘵𝘪𝘦𝘴, 𝘥𝘦𝘴𝘪𝘨𝘯, 𝘵𝘦𝘤𝘩 𝘢𝘯𝘥 𝘸𝘩𝘢𝘵𝘦𝘷𝘦𝘳 𝘳𝘢𝘣𝘣𝘪𝘵 𝘩𝘰𝘭𝘦 𝘐 𝘦𝘯𝘥 𝘶𝘱 𝘪𝘯 𝘯𝘦𝘹𝘵. 𝘊𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 𝘵𝘰 𝘤𝘰𝘥𝘦, 𝘸𝘪𝘵𝘩 𝘮𝘰𝘳𝘦 𝘤𝘶𝘳𝘪𝘰𝘴𝘪𝘵𝘺 𝘵𝘩𝘢𝘯 𝘤𝘰𝘮𝘱𝘦𝘵𝘦𝘯𝘤𝘦. ♡ ·
-</h3>
 
 <div align="center">
-<img width="298" height="384" alt="giphy" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
+
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=B5CB8E&height=130&section=header&text=AgAZaW&fontSize=40&fontColor=35472D)
+
+## Hi! ❀
+
+![Urbanism](https://img.shields.io/badge/URBANISM-B5CB8E?style=for-the-badge)
+![Technology](https://img.shields.io/badge/TECHNOLOGY-8DAA78?style=for-the-badge)
+![Design](https://img.shields.io/badge/DESIGN-526B46?style=for-the-badge)
+
+<br>
+
+<i>
+· 22, studying urban planning in Stockholm. Into cities, design, tech and whatever rabbit hole I end up in next. Currently learning to code, with more curiosity than competence. ♡ ·
+</i>
+
+<br><br>
+
+<img width="250" alt="Little companion" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
+
+<br>
+
+⸺⸺⸺ . ⸺⸺⸺
+
+### Welcome to my little corner of the internet.
+
 </div>
 
-</br>
+<table align="center">
+<tr>
+<td align="center" width="50%" valign="top">
 
-⸺⸺⸺⸺
+<h3>✦ Mostly Harmless</h3>
 
-#### 𝙃𝙤𝙗𝙗𝙞𝙚𝙨 : 
+○ Bibliophile <br>
+○ Movies <br>
+○ Drawing <br>
+○ Basketball <br>
 
-○ Bibliophile
-○ Movies
-○ Drawing
-○ Basketball 
+<br>
 
-#### 𝘾𝙪𝙧𝙧𝙚𝙣𝙩𝙡𝙮 𝙚𝙭𝙥𝙡𝙤𝙧𝙞𝙣𝙜 :
+<sub>Interest</sub>
 
-- Python and computational problem-solving
-- Git and GitHub
-- Geographic Information Systems (GIS)
-- Web development and digital prototyping
+</td>
+<td align="center" width="50%" valign="top">
 
-⸺⸺⸺⸺
+<h3>✦  Don't Panic</h3>
 
-Stockholm, Sweden
+○ Python <br>
+○ Git & GitHub <br>
+○ Geographic Information Systems <br>
+○ Web development & prototyping <br>
+
+<br>
+
+<sub>perpetually learning.</sub>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+### 𝘾𝙪𝙧𝙧𝙚𝙣𝙩𝙡𝙮 𝙚𝙭𝙥𝙡𝙤𝙧𝙞𝙣𝙜
+
+![Python](https://img.shields.io/badge/Python-DCE8BC?style=flat-square&logo=python&logoColor=35472D)
+![Git](https://img.shields.io/badge/Git-B5CB8E?style=flat-square&logo=git&logoColor=35472D)
+![GitHub](https://img.shields.io/badge/GitHub-8DAA78?style=flat-square&logo=github&logoColor=35472D)
+![QGIS](https://img.shields.io/badge/QGIS-526B46?style=flat-square&logo=qgis&logoColor=white)
+
+</div>
+
+<br>
+
+<details>
+<summary>𖦹 psst... something is hiding here</summary>
+
+<br>
+
+<div align="center">
+
+Currently experiencing another rabbit hole.
+
+Probably something involving cities, robotics, aviation or technology.
+
+♡ 
+
+</div>
+
+</details>
+
+<br>
+
+<div align="center">
+
+⸺⸺⸺ 𖦹 ⸺⸺⸺
+
+<i>quietly glowing in the corner.</i>
+
+<br>
+
+<sub>Stockholm, Sweden</sub>
+
+<br>
+
+<sub>59.33° N · 18.07° E</sub>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=B5CB8E&height=100&section=footer)
+
+</div>
