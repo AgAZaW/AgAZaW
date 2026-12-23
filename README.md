@@ -4,6 +4,19 @@
 
 `URBANISM / TECHNOLOGY / DESIGN`
 
+<div align="center">
+<img width="372" height="480" alt="giphy" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
+</div>
+
+</br>
+</br>
+</br>
+<img width="372" height="480" alt="giphy" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
+
+
+
+
+
 Based in Stockholm, Sweden.
 
 I study Urban Planning at Stockholm University and explore
