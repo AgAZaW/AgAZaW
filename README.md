@@ -5,7 +5,7 @@
 `URBANISM / TECHNOLOGY / DESIGN`
 
 <div align="center">
-<img width="372" height="480" alt="giphy" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
+<img width="298" height="384" alt="giphy" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
 </div>
 
 </br>
