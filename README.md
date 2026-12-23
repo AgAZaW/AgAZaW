@@ -3,32 +3,27 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=rounded&color=B5CB8E&height=130&section=header&text=AgAZaW&fontSize=40&fontColor=35472D)
 
-## Hi! ❀
+<sub>Hi! ❀ A CURIOUS ARRANGEMENT OF ATOMS</sub>
 
 ![Urbanism](https://img.shields.io/badge/URBANISM-B5CB8E?style=for-the-badge)
 ![Technology](https://img.shields.io/badge/TECHNOLOGY-8DAA78?style=for-the-badge)
 ![Design](https://img.shields.io/badge/DESIGN-526B46?style=for-the-badge)
 
-<br>
-
 <i>
-· 22, studying urban planning in Stockholm. Into cities, design, tech and whatever rabbit hole I end up in next. Currently learning to code, with more curiosity than competence. ♡ ·
+· 22, studying urban planning in Stockholm. Into cities, design, tech and whatever rabbit hole I end up in next. Currently learning to code, with more curiosity than experience. ♡ ·
 </i>
 
-<br><br>
+<br>
 
 <img width="250" alt="Little companion" src="https://github.com/user-attachments/assets/33eceef4-a21f-477d-b5f5-aedf6f03b508" />
 
 <br>
 
-⸺⸺⸺ . ⸺⸺⸺
+⸺⸺⸺ ✦ ⸺⸺⸺
 
-### Welcome to my little corner of the internet.
+### An unreasonable number of reasonable interests.
 
-<div align="center">
-  <img src="./fish.gif" width="65" alt="Little swimming fish" />
-</div>
-
+<img src="./fish.gif" width="65" alt="Little swimming fish" />
 
 </div>
 
@@ -36,38 +31,38 @@
 <tr>
 <td align="center" width="50%" valign="top">
 
-<h3>✦ Mostly Harmless</h3>
+<h3><i>Mostly Harmless</i></h3>
 
-○ Bibliophile <br>
-○ Movies <br>
-○ Drawing <br>
-○ Basketball <br>
+<hr>
 
-<br>
-
-<sub>Interest</sub>
+Literature <br>
+Cinema <br>
+Drawing <br>
+Basketball
 
 </td>
 <td align="center" width="50%" valign="top">
 
-<h3>✦  Don't Panic</h3>
+<h3><i>Don't Panic</i></h3>
 
-○ Python <br>
-○ Git & GitHub <br>
-○ Geographic Information Systems <br>
-○ Web development & prototyping <br>
+<hr>
 
-<br>
-
-<sub>perpetually learning.</sub>
+Python <br>
+Git & GitHub <br>
+Spatial analysis & GIS <br>
+Digital prototyping
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+<sub>Interested in systems, cities and other organised forms of chaos.</sub>
+
 <br>
 
-<div align="center">
+⸺⸺⸺ ✦ ⸺⸺⸺
 
 ### 𝘾𝙪𝙧𝙧𝙚𝙣𝙩𝙡𝙮 𝙚𝙭𝙥𝙡𝙤𝙧𝙞𝙣𝙜
 
@@ -76,38 +71,36 @@
 ![GitHub](https://img.shields.io/badge/GitHub-8DAA78?style=flat-square&logo=github&logoColor=35472D)
 ![QGIS](https://img.shields.io/badge/QGIS-526B46?style=flat-square&logo=qgis&logoColor=white)
 
+![Status](https://img.shields.io/badge/current_status-in_a_rabbit_hole-B5CB8E?style=flat-square&labelColor=526B46)
+
 </div>
 
-<br>
-
 <details>
-<summary>𖦹 psst... something is hiding here</summary>
-
-<br>
+<summary>Still figuring out the question.</summary>
 
 <div align="center">
 
-Currently experiencing another rabbit hole.
+<h1>42</h1>
 
-Probably something involving cities, robotics, aviation or technology.
-
-♡ 
+♡
 
 </div>
 
 </details>
 
-<br>
-
 <div align="center">
 
-⸺⸺⸺ 𖦹 ⸺⸺⸺
+⸺⸺⸺ ✦ ⸺⸺⸺
 
-<i>quietly glowing in the corner.</i>
+<i>Somewhere between theory and practice.</i>
 
 <br>
 
-<sub>Stockholm, Sweden</sub>
+<img src="./fish.gif" width="45" alt="Another little fish" />
+
+### To be continued, indefinitely.
+
+<sub>Stockholm, Sweden · Planet Earth</sub>
 
 <br>
 
