@@ -25,6 +25,11 @@
 
 ### Welcome to my little corner of the internet.
 
+<div align="center">
+  <img src="./fish.gif" width="65" alt="Little swimming fish" />
+</div>
+
+
 </div>
 
 <table align="center">
